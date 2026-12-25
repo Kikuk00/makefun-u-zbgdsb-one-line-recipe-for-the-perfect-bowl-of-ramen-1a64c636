@@ -1,4 +1,8 @@
-"""One-line ramen recipe entry for make.fun."""
+"""One-line ramen recipe entry for make.fun.
+
+The trick: fry the miso in sesame oil until dark before whisking it
+into the broth, so the tare tastes toasted and smoky, not raw.
+"""
 
 import os
 
