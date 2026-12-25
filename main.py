@@ -2,15 +2,16 @@
 
 Writes a single sentence (<=200 chars) to /output/entry.txt.
 The line names the broth, tare/seasoning, noodle timing,
-toppings, and one memorable trick: miso fried dark first.
+toppings, and one memorable trick: miso fried dark first,
+Sapporo-style, with butter melted in at the very end.
 """
 
 import os
 
 ENTRY = (
     "Fry 2 tbsp miso in sesame oil till dark, whisk into 400ml simmering "
-    "chicken-dashi with ginger; add 90-second fresh noodles, a soy-marinated "
-    "6.5-min egg, scallions, corn, chili crisp, and butter last."
+    "chicken-dashi with ginger; add 90-second fresh noodles, soy-marinated "
+    "6½-min egg, scallions, sweet corn, chili crisp, butter last."
 )
 
 
